@@ -126,6 +126,7 @@ public sealed class TcpClientService : IAsyncDisposable
             switch (env.MessageType)
             {
                 case MessageType.Pong:
+                    await RaiseAsync(env, body);
                     continue;
 
                 case MessageType.AuthFail:

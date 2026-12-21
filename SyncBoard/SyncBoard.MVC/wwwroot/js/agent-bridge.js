@@ -10,7 +10,7 @@
 
   class AgentBridge {
     /**
-     * @param {{ticket:string, onAgent:Function, onTcp:Function, onUdp:Function, onState:Function}} handlers
+     * @param {{ticket:string, onAgent:Function, onTcp:Function, onUdp:Function, onState:Function, onSend?:Function}} handlers
      */
     constructor(handlers) {
       this.h = handlers;
@@ -35,13 +35,24 @@
     stop() {
       this.stopped = true;
       clearTimeout(this.retryTimer);
-      if (this.ws) { try { this.ws.close(); } catch { /* ignore */ } this.ws = null; }
+      if (this.ws) {
+        const old = this.ws;
+        this.ws = null;
+        try { old.close(); } catch { /* ignore */ }
+      }
+      this.state = 'idle';
     }
 
     /** Returns false if the message could not be handed to the agent (the caller keeps it pending). */
     send(obj) {
       if (!this.ws || this.ws.readyState !== WebSocket.OPEN || this.state !== 'online') return false;
-      try { this.ws.send(JSON.stringify(obj)); return true; } catch { return false; }
+      try {
+        this.ws.send(JSON.stringify(obj));
+        if (this.h.onSend) this.h.onSend(obj);
+        return true;
+      } catch {
+        return false;
+      }
     }
 
     #setState(s) { if (this.state !== s) { this.state = s; this.h.onState(s); } }
@@ -73,7 +84,8 @@
       };
 
       ws.onclose = () => {
-        if (this.ws === ws) this.ws = null;
+        if (this.ws !== ws) return;
+        this.ws = null;
         if (this.stopped) return;
         this.#setState('offline');
         this.#scheduleRetry();

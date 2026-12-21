@@ -1,13 +1,16 @@
 @model RoomCreatedViewModel
-@{ ViewData["Title"] = "Room created"; }
+@{
+    ViewData["Title"] = "Room created";
+    var user2Url = Model.InviteUrl + (Model.InviteUrl.Contains('?') ? "&" : "?") + "agentPort=17002";
+}
 
 <main class="narrow">
-    <article class="card center">
-        <div class="badge-ok">Room created</div>
+    <article class="card card-elevated center">
+        <div class="badge-ok">Room ready</div>
         <h1>@Model.RoomName</h1>
-        <p class="muted">Share this Room ID, or send the invitation link:</p>
+        <p class="muted">Click the Room ID to copy it, or share the invitation link:</p>
 
-        <div class="room-code" id="room-code" data-copy="@Model.RoomCode">@Model.RoomCode</div>
+        <div class="room-code" id="room-code" data-copy="@Model.RoomCode" title="Click to copy Room ID">@Model.RoomCode</div>
 
         <div class="copy-row">
             <input id="invite-url" class="mono" readonly value="@Model.InviteUrl" />
@@ -17,11 +20,22 @@
 
         @if (Model.IsPrivate)
         {
-            <p class="notice">This room is private: your friend also needs the passcode you chose.</p>
+            <p class="notice">This room is private — collaborators also need the passcode you chose.</p>
         }
 
-        <a class="btn btn-primary btn-lg" asp-action="Board" asp-route-id="@Model.RoomCode">Open whiteboard</a>
-        <p class="muted small">Remember to run the local agent first: <code>dotnet run --project SyncBoard.Agent</code></p>
+        <div class="created-actions">
+            <a class="btn btn-primary btn-lg" asp-action="Board" asp-route-id="@Model.RoomCode">Open whiteboard</a>
+        </div>
+
+        <div class="demo-tip">
+            <div class="demo-tip-head">
+                <strong>Testing with 2 users on this PC?</strong>
+                <button type="button" class="btn btn-sm" data-copy-text="@user2Url">
+                    <span data-copy-label>Copy User-2 link (port 17002)</span>
+                </button>
+            </div>
+            <p class="muted small">Open the User-2 link in an incognito window or second browser while running a second agent on port <code>17002</code>.</p>
+        </div>
     </article>
 </main>
 

@@ -3,35 +3,90 @@
 
 <main class="home">
     <section class="hero">
+        <div class="hero-badges">
+            <span class="hero-badge"><i class="dot dot-indigo"></i>System.Net.Sockets</span>
+            <span class="hero-badge"><i class="dot dot-emerald"></i>Length-Prefixed TCP</span>
+            <span class="hero-badge"><i class="dot dot-amber"></i>Lossy UDP Datagrams</span>
+            <span class="hero-badge">Zero SignalR</span>
+        </div>
         <h1>Draw together, in real time.</h1>
         <p>
-            SyncBoard is a collaborative whiteboard built on raw <strong>TCP</strong> and <strong>UDP</strong> sockets.
-            Committed drawing operations travel over TCP (ordered, reliable); live cursors and stroke previews travel over UDP
-            (fast, lossy). No SignalR.
+            SyncBoard is a collaborative whiteboard engineered directly on raw <strong>TCP</strong> and <strong>UDP</strong> sockets.
+            Committed drawing operations travel over TCP (ordered, reliable, persisted); live cursors and in-progress stroke previews
+            travel over UDP (low-latency, lossy).
         </p>
     </section>
 
     <section class="cards">
-        <article class="card">
-            <h2>Create a room</h2>
-            <p class="muted">You become the owner and get a Room ID plus an invitation link to share.</p>
+        <article class="card card-elevated">
+            <div class="card-head">
+                <div class="card-icon card-icon-primary">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+                </div>
+                <div>
+                    <h2>Create a room</h2>
+                    <p class="muted small">Become the owner and get a shareable Room ID &amp; invite link.</p>
+                </div>
+            </div>
             <partial name="_CreateForm" model="Model.Create" />
         </article>
 
-        <article class="card">
-            <h2>Join a room</h2>
-            <p class="muted">Got a Room ID from a friend? Enter it here.</p>
+        <article class="card card-elevated">
+            <div class="card-head">
+                <div class="card-icon card-icon-accent">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+                </div>
+                <div>
+                    <h2>Join a room</h2>
+                    <p class="muted small">Enter an existing Room ID (e.g. <code>SB-A82K93</code>) to collaborate.</p>
+                </div>
+            </div>
             <partial name="_JoinForm" model="Model.Join" />
         </article>
     </section>
 
-    <section class="how">
-        <h2>Before you draw: start the local agent</h2>
-        <p>
-            Browsers cannot open raw TCP/UDP sockets, so each user runs the small <code>SyncBoard.Agent</code> program on their own
-            computer. It talks to your browser over a local WebSocket (<code>127.0.0.1</code> only) and to the SyncBoard server over TCP and UDP.
-        </p>
-        <pre class="code">dotnet run --project SyncBoard.Agent</pre>
-        <p class="muted">The agent prints a <strong>pairing code</strong>; the whiteboard page asks for it once.</p>
+    <section class="arch-panel">
+        <div class="arch-header">
+            <div>
+                <h2>How the socket bridge works</h2>
+                <p class="muted small">Browsers cannot open raw TCP/UDP sockets, so each user runs a lightweight loopback agent.</p>
+            </div>
+            <button type="button" class="btn btn-sm" data-copy-text="dotnet run --project SyncBoard.Agent">
+                <span data-copy-label>Copy agent command</span>
+            </button>
+        </div>
+
+        <div class="arch-flow" aria-label="Network topology">
+            <div class="arch-node">
+                <span class="arch-step">1</span>
+                <strong>Browser Canvas</strong>
+                <span class="muted small">HTML5 Canvas + Optimistic Rendering</span>
+            </div>
+            <div class="arch-link">
+                <span class="arch-proto arch-proto-ws">WS 127.0.0.1</span>
+                <span class="arch-arrow">⇄</span>
+                <span class="muted xs">Pairing code + Origin check</span>
+            </div>
+            <div class="arch-node">
+                <span class="arch-step">2</span>
+                <strong>SyncBoard.Agent</strong>
+                <span class="muted small">Local TcpClient + UdpClient bridge</span>
+            </div>
+            <div class="arch-link">
+                <span class="arch-proto arch-proto-tcp">TCP :9000</span>
+                <span class="arch-proto arch-proto-udp">UDP :9001</span>
+                <span class="arch-arrow">⇄</span>
+            </div>
+            <div class="arch-node arch-node-server">
+                <span class="arch-step">3</span>
+                <strong>Central Server</strong>
+                <span class="muted small">Per-room lock · Sequencing · Broadcast</span>
+            </div>
+        </div>
+
+        <div class="code-bar">
+            <pre class="code">dotnet run --project SyncBoard.Agent</pre>
+            <span class="muted small">Start the agent, copy its <strong>8-character pairing code</strong>, and enter it once on the whiteboard.</span>
+        </div>
     </section>
 </main>

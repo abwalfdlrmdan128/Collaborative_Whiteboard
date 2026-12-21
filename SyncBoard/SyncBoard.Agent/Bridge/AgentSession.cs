@@ -124,6 +124,12 @@ public sealed class AgentSession : IAsyncDisposable
             switch (type)
             {
                 case "op": await HandleOpAsync(root, ct); break;
+                case "tcpPing":
+                {
+                    var pingId = root.TryGetProperty("messageId", out var pid) && pid.ValueKind == JsonValueKind.String ? pid.GetString() : null;
+                    if (_tcp != null) await _tcp.SendAsync(Envelope.Create(MessageType.Ping, _me?.RoomCode, _me?.UserId, messageId: pingId), ct);
+                    break;
+                }
                 case "requestState": if (_tcp != null) await _tcp.SendAsync(Envelope.Create(MessageType.RequestState, _me?.RoomCode, _me?.UserId), ct); break;
                 case "leave":
                     if (_tcp != null) await _tcp.SendAsync(Envelope.Create(MessageType.Leave, _me?.RoomCode, _me?.UserId), ct);

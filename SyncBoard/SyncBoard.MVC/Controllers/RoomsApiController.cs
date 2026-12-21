@@ -2,12 +2,15 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.RateLimiting;
 using SyncBoard.Core.DTOs;
 using SyncBoard.MVC.Services;
+using SyncBoard.Network.Connections;
 using SyncBoard.Network.Rooms;
+using SyncBoard.Network.TCP;
+using SyncBoard.Network.UDP;
 
 namespace SyncBoard.MVC.Controllers;
 
 /// <summary>
-/// JSON API: create / validate / join rooms, list members, load the board.
+/// JSON API: create / validate / join rooms, list members, load the board, inspect live socket stats.
 /// Read endpoints for a room's data require membership: either the session ticket in the X-SyncBoard-Ticket header
 /// or the signed room cookie.
 /// </summary>
@@ -17,11 +20,23 @@ public class RoomsApiController : ControllerBase
 {
     private readonly RoomService _rooms;
     private readonly RoomSessionCookie _cookie;
+    private readonly TcpConnectionManager _tcpConnections;
+    private readonly UdpServer _udpServer;
+    private readonly UdpMessageHandler _udpHandler;
+    private readonly RoomManager _roomManager;
+    private readonly ServerEndpointInfo _endpoints;
 
-    public RoomsApiController(RoomService rooms, RoomSessionCookie cookie)
+    public RoomsApiController(RoomService rooms, RoomSessionCookie cookie,
+        TcpConnectionManager tcpConnections, UdpServer udpServer, UdpMessageHandler udpHandler,
+        RoomManager roomManager, ServerEndpointInfo endpoints)
     {
         _rooms = rooms;
         _cookie = cookie;
+        _tcpConnections = tcpConnections;
+        _udpServer = udpServer;
+        _udpHandler = udpHandler;
+        _roomManager = roomManager;
+        _endpoints = endpoints;
     }
 
     /// <summary>Validate a room id: does it exist, is it active, is it private?</summary>
@@ -68,6 +83,31 @@ public class RoomsApiController : ControllerBase
         if (await Authorize(code, ct) == null) return Unauthorized();
         var runtime = await _rooms.GetRuntimeAsync(code, ct);
         return runtime == null ? NotFound() : runtime.GetBoardCopy();
+    }
+
+    [HttpGet("{code}/stats")]
+    public async Task<ActionResult> Stats(string code, CancellationToken ct)
+    {
+        if (await Authorize(code, ct) == null) return Unauthorized();
+        var runtime = await _rooms.GetRuntimeAsync(code, ct);
+        if (runtime == null) return NotFound();
+
+        return Ok(new
+        {
+            tcpPort = _endpoints.TcpPort,
+            udpPort = _endpoints.UdpPort,
+            activeRooms = _roomManager.RoomCount,
+            tcpConnections = _tcpConnections.Count,
+            roomSessions = runtime.SessionCount,
+            roomOnlineUsers = runtime.OnlineUserCount,
+            roomSequence = runtime.LastSequence,
+            udpForwarded = _udpHandler.Forwarded,
+            udpStaleDropped = _udpHandler.Stale,
+            udpRateLimited = _udpHandler.RateLimited,
+            udpUnregistered = _udpHandler.Unregistered,
+            udpMalformed = _udpHandler.Malformed,
+            udpOversizedDropped = _udpServer.OversizedDropped
+        });
     }
 
     private Task<Guid?> Authorize(string code, CancellationToken ct)
