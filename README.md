@@ -1,2 +1,2 @@
-# SyncBoard – Real-Time Collaborative Whiteboard (TCP + UDP)
+# Real-Time Collaborative Whiteboard (TCP + UDP)
 
