@@ -1,0 +1,30 @@
+@model JoinRoomViewModel
+@{
+    ViewData.TemplateInfo.HtmlFieldPrefix = "Join";
+    bool fromHome = (string?)ViewContext.RouteData.Values["controller"] == "Home";
+}
+<form asp-controller="Room" asp-action="Join" method="post" class="card-form" autocomplete="off">
+    @if (fromHome)
+    {
+        <input type="hidden" name="fromHome" value="true" />
+    }
+    <div class="field">
+        <label asp-for="RoomCode"></label>
+        <input asp-for="RoomCode" maxlength="16" placeholder="SB-A82K93" class="mono" />
+        <span asp-validation-for="RoomCode" class="field-error"></span>
+    </div>
+    <div class="field">
+        <label asp-for="DisplayName"></label>
+        <input asp-for="DisplayName" maxlength="24" placeholder="e.g. Bob" />
+        <span asp-validation-for="DisplayName" class="field-error"></span>
+    </div>
+    @if (Model.RoomIsPrivate || ViewData.ModelState.ContainsKey("Join.Passcode"))
+    {
+        <div class="field">
+            <label asp-for="Passcode"></label>
+            <input asp-for="Passcode" type="password" maxlength="64" />
+            <span asp-validation-for="Passcode" class="field-error"></span>
+        </div>
+    }
+    <button type="submit" class="btn btn-primary">Join room</button>
+</form>

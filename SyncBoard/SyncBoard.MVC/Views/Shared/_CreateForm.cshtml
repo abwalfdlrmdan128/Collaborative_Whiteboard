@@ -1,0 +1,20 @@
+@model CreateRoomViewModel
+@{ ViewData.TemplateInfo.HtmlFieldPrefix = "Create"; }
+<form asp-controller="Room" asp-action="Create" method="post" class="card-form" autocomplete="off">
+    <div class="field">
+        <label asp-for="DisplayName"></label>
+        <input asp-for="DisplayName" maxlength="24" placeholder="e.g. Alice" />
+        <span asp-validation-for="DisplayName" class="field-error"></span>
+    </div>
+    <div class="field">
+        <label asp-for="RoomName"></label>
+        <input asp-for="RoomName" maxlength="60" placeholder="Design review" />
+        <span asp-validation-for="RoomName" class="field-error"></span>
+    </div>
+    <div class="field">
+        <label asp-for="Passcode"></label>
+        <input asp-for="Passcode" type="password" maxlength="64" />
+        <span asp-validation-for="Passcode" class="field-error"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Create room</button>
+</form>

@@ -1,0 +1,92 @@
+@model BoardViewModel
+@{
+    ViewData["Title"] = Model.RoomName;
+    ViewData["HideHeader"] = true;
+    ViewData["BodyClass"] = "board-page";
+}
+
+<div id="board-config" hidden
+     data-room-code="@Model.RoomCode"
+     data-room-name="@Model.RoomName"
+     data-user-id="@Model.UserId"
+     data-display-name="@Model.DisplayName"
+     data-role="@Model.Role"
+     data-ticket="@Model.Ticket"
+     data-invite-url="@Model.InviteUrl"
+     data-agent-port="@Model.DefaultAgentPort"></div>
+
+<div class="board-layout">
+    <header class="topbar">
+        <a class="brand" asp-controller="Home" asp-action="Index" title="Home">
+            <img src="~/images/logo.svg" alt="" width="24" height="24" />
+        </a>
+        <div class="room-info">
+            <strong class="room-name" id="room-name"></strong>
+            <span class="mono room-id" id="room-id"></span>
+        </div>
+        <div class="users" id="users" aria-label="Online users"></div>
+        <div class="topbar-actions">
+            <button type="button" class="btn btn-sm" id="copy-link">Copy invite link</button>
+            <form asp-action="Leave" asp-route-id="@Model.RoomCode" method="post" id="leave-form">
+                <button type="submit" class="btn btn-sm btn-danger" id="leave-btn">Leave room</button>
+            </form>
+        </div>
+    </header>
+
+    <aside class="toolbar" aria-label="Drawing tools">
+        <button class="tool active" data-tool="pen" title="Pen (P)">✏️<span>Pen</span></button>
+        <button class="tool" data-tool="eraser" title="Eraser (E)">🧽<span>Eraser</span></button>
+        <button class="tool" data-tool="line" title="Line (L)">╱<span>Line</span></button>
+        <button class="tool" data-tool="rectangle" title="Rectangle (R)">▭<span>Rect</span></button>
+        <button class="tool" data-tool="circle" title="Circle (C)">◯<span>Circle</span></button>
+        <button class="tool" data-tool="text" title="Text (T)">T<span>Text</span></button>
+        <hr />
+        <label class="tool-input" title="Color"><input type="color" id="color" value="#1f2937" /><span>Color</span></label>
+        <label class="tool-input" title="Line width"><input type="range" id="width" min="1" max="30" value="4" /><span id="width-label">4 px</span></label>
+        <hr />
+        <button class="tool" id="undo" title="Undo (Ctrl+Z)" disabled>↶<span>Undo</span></button>
+        <button class="tool" id="redo" title="Redo (Ctrl+Y)" disabled>↷<span>Redo</span></button>
+        <button class="tool danger" id="clear" title="Clear board" disabled>🗑<span>Clear</span></button>
+    </aside>
+
+    <main class="canvas-area" id="canvas-area">
+        <div class="canvas-wrap" id="canvas-wrap">
+            <canvas id="board" width="1600" height="900"></canvas>
+            <canvas id="overlay" width="1600" height="900"></canvas>
+            <div id="cursors" class="cursors"></div>
+            <input id="text-input" class="text-input" type="text" maxlength="500" hidden />
+        </div>
+    </main>
+
+    <footer class="statusbar">
+        <span class="pill" id="st-agent" data-state="off"><i></i>Agent</span>
+        <span class="pill" id="st-tcp" data-state="off"><i></i>TCP</span>
+        <span class="pill" id="st-udp" data-state="off"><i></i>UDP</span>
+        <span class="status-text" id="st-text">Starting…</span>
+        <span class="spacer"></span>
+        <span class="muted small" id="st-seq"></span>
+    </footer>
+</div>
+
+<div class="modal" id="agent-modal" hidden>
+    <div class="modal-card">
+        <h2 id="agent-modal-title">Connect the local agent</h2>
+        <p id="agent-modal-text" class="muted"></p>
+        <pre class="code">dotnet run --project SyncBoard.Agent</pre>
+        <div class="field">
+            <label for="agent-port">Agent port</label>
+            <input id="agent-port" type="number" min="1" max="65535" class="mono" />
+        </div>
+        <div class="field">
+            <label for="agent-code">Pairing code (shown in the agent console)</label>
+            <input id="agent-code" class="mono" maxlength="9" placeholder="XXXX-XXXX" autocomplete="off" />
+        </div>
+        <p class="field-error" id="agent-error"></p>
+        <button type="button" class="btn btn-primary" id="agent-connect">Connect</button>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/agent-bridge.js" asp-append-version="true"></script>
+    <script src="~/js/whiteboard.js" asp-append-version="true"></script>
+}

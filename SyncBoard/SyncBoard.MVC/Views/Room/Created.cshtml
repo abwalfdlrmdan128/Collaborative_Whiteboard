@@ -1,0 +1,30 @@
+@model RoomCreatedViewModel
+@{ ViewData["Title"] = "Room created"; }
+
+<main class="narrow">
+    <article class="card center">
+        <div class="badge-ok">Room created</div>
+        <h1>@Model.RoomName</h1>
+        <p class="muted">Share this Room ID, or send the invitation link:</p>
+
+        <div class="room-code" id="room-code" data-copy="@Model.RoomCode">@Model.RoomCode</div>
+
+        <div class="copy-row">
+            <input id="invite-url" class="mono" readonly value="@Model.InviteUrl" />
+            <button type="button" class="btn" id="copy-invite" data-target="invite-url">Copy link</button>
+            <button type="button" class="btn" id="share-invite" data-title="Join my SyncBoard room" data-url="@Model.InviteUrl">Share</button>
+        </div>
+
+        @if (Model.IsPrivate)
+        {
+            <p class="notice">This room is private: your friend also needs the passcode you chose.</p>
+        }
+
+        <a class="btn btn-primary btn-lg" asp-action="Board" asp-route-id="@Model.RoomCode">Open whiteboard</a>
+        <p class="muted small">Remember to run the local agent first: <code>dotnet run --project SyncBoard.Agent</code></p>
+    </article>
+</main>
+
+@section Scripts {
+    <script src="~/js/created.js" asp-append-version="true"></script>
+}

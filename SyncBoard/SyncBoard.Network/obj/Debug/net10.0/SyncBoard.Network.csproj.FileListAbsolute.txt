@@ -1,0 +1,15 @@
+E:\.net project\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Network.deps.json
+E:\.net project\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Network.dll
+E:\.net project\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Network.pdb
+E:\.net project\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Core.dll
+E:\.net project\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Core.pdb
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.csproj.AssemblyReference.cache
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.GeneratedMSBuildEditorConfig.editorconfig
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.AssemblyInfoInputs.cache
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.AssemblyInfo.cs
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.csproj.CoreCompileInputs.cache
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoar.22C6D45A.Up2Date
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.dll
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\refint\SyncBoard.Network.dll
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.pdb
+E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\ref\SyncBoard.Network.dll

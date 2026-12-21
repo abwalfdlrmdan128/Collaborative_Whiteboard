@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <!-- Gives us Microsoft.Extensions.Hosting / Logging / Options / Configuration without any NuGet download. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\SyncBoard.Core\SyncBoard.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SyncBoard.Tests" />
+  </ItemGroup>
+</Project>

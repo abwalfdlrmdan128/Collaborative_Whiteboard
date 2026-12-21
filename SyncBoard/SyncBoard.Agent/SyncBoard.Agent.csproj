@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>SyncBoard.Agent</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Only used for Microsoft.Extensions.Hosting / Logging / Configuration (no web server is started by the agent). -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\SyncBoard.Core\SyncBoard.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

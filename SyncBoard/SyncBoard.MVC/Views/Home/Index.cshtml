@@ -1,0 +1,37 @@
+@model HomeViewModel
+@{ ViewData["Title"] = "Home"; }
+
+<main class="home">
+    <section class="hero">
+        <h1>Draw together, in real time.</h1>
+        <p>
+            SyncBoard is a collaborative whiteboard built on raw <strong>TCP</strong> and <strong>UDP</strong> sockets.
+            Committed drawing operations travel over TCP (ordered, reliable); live cursors and stroke previews travel over UDP
+            (fast, lossy). No SignalR.
+        </p>
+    </section>
+
+    <section class="cards">
+        <article class="card">
+            <h2>Create a room</h2>
+            <p class="muted">You become the owner and get a Room ID plus an invitation link to share.</p>
+            <partial name="_CreateForm" model="Model.Create" />
+        </article>
+
+        <article class="card">
+            <h2>Join a room</h2>
+            <p class="muted">Got a Room ID from a friend? Enter it here.</p>
+            <partial name="_JoinForm" model="Model.Join" />
+        </article>
+    </section>
+
+    <section class="how">
+        <h2>Before you draw: start the local agent</h2>
+        <p>
+            Browsers cannot open raw TCP/UDP sockets, so each user runs the small <code>SyncBoard.Agent</code> program on their own
+            computer. It talks to your browser over a local WebSocket (<code>127.0.0.1</code> only) and to the SyncBoard server over TCP and UDP.
+        </p>
+        <pre class="code">dotnet run --project SyncBoard.Agent</pre>
+        <p class="muted">The agent prints a <strong>pairing code</strong>; the whiteboard page asks for it once.</p>
+    </section>
+</main>

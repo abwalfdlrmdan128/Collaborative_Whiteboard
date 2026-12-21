@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="..\SyncBoard.Core\SyncBoard.Core.csproj" />
+    <ProjectReference Include="..\SyncBoard.Network\SyncBoard.Network.csproj" />
+    <ProjectReference Include="..\SyncBoard.Infrastructure\SyncBoard.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

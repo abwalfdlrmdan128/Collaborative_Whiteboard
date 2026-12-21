@@ -1,0 +1,13 @@
+@model JoinRoomViewModel
+@{ ViewData["Title"] = "Join room"; }
+
+<main class="narrow">
+    <article class="card">
+        <h1>Join a room</h1>
+        @if (!string.IsNullOrEmpty(Model.RoomName))
+        {
+            <p class="muted">You were invited to <strong>@Model.RoomName</strong>.</p>
+        }
+        <partial name="_JoinForm" model="Model" />
+    </article>
+</main>

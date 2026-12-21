@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - SyncBoard</title>
+    <link rel="icon" type="image/svg+xml" href="~/images/logo.svg" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="@ViewData["BodyClass"]">
+    @if (ViewData["HideHeader"] == null)
+    {
+        <header class="site-header">
+            <a class="brand" asp-controller="Home" asp-action="Index">
+                <img src="~/images/logo.svg" alt="" width="28" height="28" />
+                <span>SyncBoard</span>
+            </a>
+            <span class="tagline">Real-time collaborative whiteboard · TCP + UDP sockets</span>
+        </header>
+    }
+    @RenderBody()
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
