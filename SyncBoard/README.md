@@ -1,4 +1,4 @@
-# SyncBoard – Real-Time Collaborative Whiteboard (TCP + UDP, no SignalR)
+# SyncBoard – Real-Time Collaborative Whiteboard (TCP + UDP)
 
 An academic **Network Programming** project: a collaborative whiteboard whose real-time layer is written directly on
 `System.Net.Sockets` (`TcpListener`/`TcpClient`/`NetworkStream`, `UdpClient`) – no SignalR, no networking libraries, no HTTP polling.
