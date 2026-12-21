@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\.net project\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj": {}
+    "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj": {}
   },
   "projects": {
-    "E:\\.net project\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj": {
+    "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\.net project\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj",
+        "projectUniqueName": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj",
         "projectName": "SyncBoard.Agent",
-        "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj",
+        "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Agent\\SyncBoard.Agent.csproj",
         "packagesPath": "C:\\Users\\UG\\.nuget\\packages\\",
-        "outputPath": "E:\\.net project\\SyncBoard\\SyncBoard.Agent\\obj\\",
+        "outputPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Agent\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -33,8 +33,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj": {
-                "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj"
+              "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj": {
+                "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj"
               }
             }
           }
@@ -492,14 +492,14 @@
         }
       }
     },
-    "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj": {
+    "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj",
+        "projectUniqueName": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj",
         "projectName": "SyncBoard.Core",
-        "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj",
+        "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj",
         "packagesPath": "C:\\Users\\UG\\.nuget\\packages\\",
-        "outputPath": "E:\\.net project\\SyncBoard\\SyncBoard.Core\\obj\\",
+        "outputPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

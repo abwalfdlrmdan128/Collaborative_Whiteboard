@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SyncBoard.MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7f34062eeca7c0904592b501d39822d32d88ec41")]
 [assembly: System.Reflection.AssemblyProductAttribute("SyncBoard.MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SyncBoard.MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1167,11 +1167,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\.net project\\SyncBoard\\SyncBoard.MVC\\SyncBoard.MVC.csproj",
+      "projectUniqueName": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.MVC\\SyncBoard.MVC.csproj",
       "projectName": "SyncBoard.MVC",
-      "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.MVC\\SyncBoard.MVC.csproj",
+      "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.MVC\\SyncBoard.MVC.csproj",
       "packagesPath": "C:\\Users\\UG\\.nuget\\packages\\",
-      "outputPath": "E:\\.net project\\SyncBoard\\SyncBoard.MVC\\obj\\",
+      "outputPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.MVC\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1193,14 +1193,14 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj": {
-              "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj"
+            "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj": {
+              "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Core\\SyncBoard.Core.csproj"
             },
-            "E:\\.net project\\SyncBoard\\SyncBoard.Infrastructure\\SyncBoard.Infrastructure.csproj": {
-              "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.Infrastructure\\SyncBoard.Infrastructure.csproj"
+            "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Infrastructure\\SyncBoard.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Infrastructure\\SyncBoard.Infrastructure.csproj"
             },
-            "E:\\.net project\\SyncBoard\\SyncBoard.Network\\SyncBoard.Network.csproj": {
-              "projectPath": "E:\\.net project\\SyncBoard\\SyncBoard.Network\\SyncBoard.Network.csproj"
+            "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Network\\SyncBoard.Network.csproj": {
+              "projectPath": "C:\\Users\\UG\\Documents\\GitHub\\Collaborative_Whiteboard\\SyncBoard\\SyncBoard.Network\\SyncBoard.Network.csproj"
             }
           }
         }

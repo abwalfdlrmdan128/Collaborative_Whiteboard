@@ -9,3 +9,15 @@ E:\.net project\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.dll
 E:\.net project\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\refint\SyncBoard.Core.dll
 E:\.net project\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.pdb
 E:\.net project\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\ref\SyncBoard.Core.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\bin\Debug\net10.0\SyncBoard.Core.deps.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\bin\Debug\net10.0\SyncBoard.Core.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\bin\Debug\net10.0\SyncBoard.Core.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.AssemblyInfo.cs
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.sourcelink.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\refint\SyncBoard.Core.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\SyncBoard.Core.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Core\obj\Debug\net10.0\ref\SyncBoard.Core.dll

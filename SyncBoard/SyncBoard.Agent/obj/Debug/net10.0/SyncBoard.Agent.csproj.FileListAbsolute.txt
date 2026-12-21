@@ -17,3 +17,23 @@ E:\.net project\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\refint\SyncBoard.Age
 E:\.net project\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.pdb
 E:\.net project\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.genruntimeconfig.cache
 E:\.net project\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\ref\SyncBoard.Agent.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\appsettings.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Agent.exe
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Agent.deps.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Agent.runtimeconfig.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Agent.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Agent.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Core.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\bin\Debug\net10.0\SyncBoard.Core.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.csproj.AssemblyReference.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.AssemblyInfo.cs
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.sourcelink.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoar.5B5EF40B.Up2Date
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\refint\SyncBoard.Agent.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\SyncBoard.Agent.genruntimeconfig.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Agent\obj\Debug\net10.0\ref\SyncBoard.Agent.dll

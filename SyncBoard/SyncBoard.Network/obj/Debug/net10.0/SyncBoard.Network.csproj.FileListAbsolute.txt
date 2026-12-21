@@ -13,3 +13,19 @@ E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.
 E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\refint\SyncBoard.Network.dll
 E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.pdb
 E:\.net project\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\ref\SyncBoard.Network.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Network.deps.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Network.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Network.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Core.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\bin\Debug\net10.0\SyncBoard.Core.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.csproj.AssemblyReference.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.AssemblyInfoInputs.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.AssemblyInfo.cs
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.csproj.CoreCompileInputs.cache
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.sourcelink.json
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoar.22C6D45A.Up2Date
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\refint\SyncBoard.Network.dll
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\SyncBoard.Network.pdb
+C:\Users\UG\Documents\GitHub\Collaborative_Whiteboard\SyncBoard\SyncBoard.Network\obj\Debug\net10.0\ref\SyncBoard.Network.dll
